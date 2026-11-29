@@ -9,6 +9,7 @@
   author      = {Zou, Jiaxiang and Chen, Yonghao and Meng, Rui and Wu, Ruilong and Chen, Xinyu},
   booktitle   = {Proceedings of the ACM SIGOPS Annual Technical Conference (ATC)},
   year        = {2026},
+  pdf         = {tensorbridge-atc26.pdf},
   code        = {https://github.com/CLab-HKUST-GZ/atc26-tensorbridge},
   abstract    = {TensorBridge enables Hopper GPUs to execute microscaled NVFP4 weight checkpoints directly on FP8 Tensor Cores through fast in-register FPMA integer-addition dequantization, offline scale prefolding, and subnormal/zero recoding, overlapping weight conversion with WGMMA execution.}
 }
@@ -17,11 +18,13 @@
   abbr        = {ICML},
   bibtex_show = {true},
   selected    = {true},
-  title       = {MixFP4: Extending NVFP4 to Mixed Micro-Format via Scale-Bit Reuse and Tensor Core Co-design},
+  title       = {MixFP4: Enhancing NVFP4 with Adaptive FP4/INT4 Block Representations},
   author      = {Zou, Jiaxiang and Chen, Yonghao and Wu, Ruilong and Chen, Xinyu},
-  booktitle   = {Proceedings of the International Conference on Machine Learning (ICML)},
+  booktitle   = {Proceedings of the 43rd International Conference on Machine Learning (ICML)},
   year        = {2026},
-  abstract    = {MixFP4 extends NVFP4 by adaptively selecting between E2M1 and E1M2 per block to handle both outlier-heavy and flat distributions, encoding the format bit with zero metadata overhead by reusing the always-positive FP8 E4M3 scale sign bit and decoding into a unified E2M2 compute representation.}
+  pdf         = {mixfp4-icml26.pdf},
+  arxiv       = {2605.31035},
+  abstract    = {MixFP4 extends NVFP4 by adaptively selecting between E2M1 and E1M2 per block to handle heterogeneous block-level tensor statistics, encoding the format bit with zero additional metadata by repurposing the sign bit of the FP8 E4M3 block scale and decoding into a unified E2M2 compute representation.}
 }
 
 @inproceedings{chen2026unicore,
@@ -30,8 +33,10 @@
   selected    = {true},
   title       = {UniCore: A Bit-Width Scalable GEMM Unit for Unified LLM Inference},
   author      = {Chen*, Yonghao and Zou*, Jiaxiang and Chen, Xingyu and Xu, Chenxi and Guo, Jingyu and Chen, Xinyu},
-  booktitle   = {Proceedings of the International Symposium on Computer Architecture (ISCA)},
+  booktitle   = {Proceedings of the 53rd ACM/IEEE Annual International Symposium on Computer Architecture (ISCA)},
   year        = {2026},
+  doi         = {10.1109/isca66397.2026.00176},
+  pdf         = {unicore-isca26.pdf},
   code        = {https://github.com/CLab-HKUST-GZ/isca53-unicore-ae},
   annotation  = {* Equal contribution},
   abstract    = {UniCore introduces a bit-width scalable GEMM architecture combining cascadable S-FPMA adder slices, dual-path error compensation, and the DynFP format to uniformly support W4A4, W4A8, W8A8, and W16A16 LLM inference with high area efficiency.}
@@ -45,6 +50,8 @@
   author      = {Zou*, Jiaxiang and Chen*, Yonghao and Chen, Xingyu and Xu, Chenxi and Chen, Xinyu},
   booktitle   = {Proceedings of the 58th IEEE/ACM International Symposium on Microarchitecture (MICRO)},
   year        = {2025},
+  doi         = {10.1145/3725843.3756094},
+  pdf         = {axcore-micro25.pdf},
   code        = {https://github.com/CLab-HKUST-GZ/micro58-axcore},
   annotation  = {* Equal contribution},
   abstract    = {AxCore combines weight-only quantization with low-bit integer-addition floating-point multiplication approximation, subnormal conversion, and format-aware quantization to process compressed weights and high-precision activations directly with 6.3x--12.5x higher compute density.}
@@ -58,6 +65,8 @@
   author      = {Chen, Yonghao and Zou, Jiaxiang and Chen, Xinyu},
   booktitle   = {Proceedings of the 62nd ACM/IEEE Design Automation Conference (DAC)},
   year        = {2025},
+  doi         = {10.1109/dac63849.2025.11133083},
+  pdf         = {april-dac25.pdf},
   code        = {https://github.com/CLabGit/April},
   abstract    = {April mitigates precision degradation in logarithm-based floating-point multiplication approximation via hardware-efficient down-sampling compensation, flexible bias, and configurable systolic array generation.}
 }
