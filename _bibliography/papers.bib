@@ -2,71 +2,57 @@
 ---
 
 @inproceedings{zou2026tensorbridge,
-  abbr        = {ATC},
-  bibtex_show = {true},
-  selected    = {true},
-  title       = {TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving},
-  author      = {Zou, Jiaxiang and Chen, Yonghao and Meng, Rui and Wu, Ruilong and Chen, Xinyu},
-  booktitle   = {Proceedings of the ACM SIGOPS Annual Technical Conference (ATC)},
-  year        = {2026},
-  pdf         = {tensorbridge-atc26.pdf},
-  code        = {https://github.com/CLab-HKUST-GZ/atc26-tensorbridge},
-  abstract    = {TensorBridge enables Hopper GPUs to execute microscaled NVFP4 weight checkpoints directly on FP8 Tensor Cores through fast in-register FPMA integer-addition dequantization, offline scale prefolding, and subnormal/zero recoding, overlapping weight conversion with WGMMA execution.}
+  abbr      = {ATC},
+  selected  = {true},
+  title     = {TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving},
+  author    = {Zou, Jiaxiang and Chen, Yonghao and Meng, Rui and Wu, Ruilong and Chen, Xinyu},
+  booktitle = {Proceedings of the ACM SIGOPS Annual Technical Conference (ATC)},
+  year      = {2026},
+  pdf       = {https://dl.acm.org/doi/10.1145/3828523.3857032},
+  code      = {https://github.com/revollllt/atc26-tensorbridge}
 }
 
 @inproceedings{zou2026mixfp4,
-  abbr        = {ICML},
-  bibtex_show = {true},
-  selected    = {true},
-  title       = {MixFP4: Enhancing NVFP4 with Adaptive FP4/INT4 Block Representations},
-  author      = {Zou, Jiaxiang and Chen, Yonghao and Wu, Ruilong and Chen, Xinyu},
-  booktitle   = {Proceedings of the 43rd International Conference on Machine Learning (ICML)},
-  year        = {2026},
-  pdf         = {mixfp4-icml26.pdf},
-  arxiv       = {2605.31035},
-  abstract    = {MixFP4 extends NVFP4 by adaptively selecting between E2M1 and E1M2 per block to handle heterogeneous block-level tensor statistics, encoding the format bit with zero additional metadata by repurposing the sign bit of the FP8 E4M3 block scale and decoding into a unified E2M2 compute representation.}
+  abbr      = {ICML},
+  selected  = {true},
+  title     = {MixFP4: Enhancing NVFP4 with Adaptive FP4/INT4 Block Representations},
+  author    = {Zou, Jiaxiang and Chen, Yonghao and Wu, Ruilong and Chen, Xinyu},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning (ICML)},
+  year      = {2026},
+  pdf       = {https://openreview.net/forum?id=dSjVTpQyIk}
 }
 
 @inproceedings{chen2026unicore,
-  abbr        = {ISCA},
-  bibtex_show = {true},
-  selected    = {true},
-  title       = {UniCore: A Bit-Width Scalable GEMM Unit for Unified LLM Inference},
-  author      = {Chen*, Yonghao and Zou*, Jiaxiang and Chen, Xingyu and Xu, Chenxi and Guo, Jingyu and Chen, Xinyu},
-  booktitle   = {Proceedings of the 53rd ACM/IEEE Annual International Symposium on Computer Architecture (ISCA)},
-  year        = {2026},
-  doi         = {10.1109/isca66397.2026.00176},
-  pdf         = {unicore-isca26.pdf},
-  code        = {https://github.com/CLab-HKUST-GZ/isca53-unicore-ae},
-  annotation  = {* Equal contribution},
-  abstract    = {UniCore introduces a bit-width scalable GEMM architecture combining cascadable S-FPMA adder slices, dual-path error compensation, and the DynFP format to uniformly support W4A4, W4A8, W8A8, and W16A16 LLM inference with high area efficiency.}
+  abbr       = {ISCA},
+  selected   = {true},
+  title      = {UniCore: A Bit-Width Scalable GEMM Unit for Unified LLM Inference},
+  author     = {Chen*, Yonghao and Zou*, Jiaxiang and Chen, Xingyu and Xu, Chenxi and Guo, Jingyu and Chen, Xinyu},
+  booktitle  = {Proceedings of the 53rd ACM/IEEE Annual International Symposium on Computer Architecture (ISCA)},
+  year       = {2026},
+  pdf        = {https://doi.org/10.1109/ISCA66397.2026.00176},
+  code       = {https://github.com/CLab-HKUST-GZ/isca53-unicore-ae},
+  annotation = {* Equal contribution}
 }
 
 @inproceedings{zou2025axcore,
-  abbr        = {MICRO},
-  bibtex_show = {true},
-  selected    = {true},
-  title       = {AxCore: A Quantization-Aware Approximate GEMM Unit for LLM Inference},
-  author      = {Zou*, Jiaxiang and Chen*, Yonghao and Chen, Xingyu and Xu, Chenxi and Chen, Xinyu},
-  booktitle   = {Proceedings of the 58th IEEE/ACM International Symposium on Microarchitecture (MICRO)},
-  year        = {2025},
-  doi         = {10.1145/3725843.3756094},
-  pdf         = {axcore-micro25.pdf},
-  code        = {https://github.com/CLab-HKUST-GZ/micro58-axcore},
-  annotation  = {* Equal contribution},
-  abstract    = {AxCore combines weight-only quantization with low-bit integer-addition floating-point multiplication approximation, subnormal conversion, and format-aware quantization to process compressed weights and high-precision activations directly with 6.3x--12.5x higher compute density.}
+  abbr       = {MICRO},
+  selected   = {true},
+  title      = {AxCore: A Quantization-Aware Approximate GEMM Unit for LLM Inference},
+  author     = {Zou*, Jiaxiang and Chen*, Yonghao and Chen, Xingyu and Xu, Chenxi and Chen, Xinyu},
+  booktitle  = {Proceedings of the 58th IEEE/ACM International Symposium on Microarchitecture (MICRO)},
+  year       = {2025},
+  pdf        = {https://dl.acm.org/doi/10.1145/3725843.3756094},
+  code       = {https://github.com/CLab-HKUST-GZ/micro58-axcore},
+  annotation = {* Equal contribution}
 }
 
 @inproceedings{chen2025april,
-  abbr        = {DAC},
-  bibtex_show = {true},
-  selected    = {true},
-  title       = {April: Accuracy-Improved Floating-Point Approximation For Neural Network Accelerators},
-  author      = {Chen, Yonghao and Zou, Jiaxiang and Chen, Xinyu},
-  booktitle   = {Proceedings of the 62nd ACM/IEEE Design Automation Conference (DAC)},
-  year        = {2025},
-  doi         = {10.1109/dac63849.2025.11133083},
-  pdf         = {april-dac25.pdf},
-  code        = {https://github.com/CLabGit/April},
-  abstract    = {April mitigates precision degradation in logarithm-based floating-point multiplication approximation via hardware-efficient down-sampling compensation, flexible bias, and configurable systolic array generation.}
+  abbr      = {DAC},
+  selected  = {true},
+  title     = {April: Accuracy-Improved Floating-Point Approximation For Neural Network Accelerators},
+  author    = {Chen, Yonghao and Zou, Jiaxiang and Chen, Xinyu},
+  booktitle = {Proceedings of the 62nd ACM/IEEE Design Automation Conference (DAC)},
+  year      = {2025},
+  pdf       = {https://ieeexplore.ieee.org/document/11133083},
+  code      = {https://github.com/CLabGit/April}
 }
